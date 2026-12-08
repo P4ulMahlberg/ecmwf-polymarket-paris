@@ -1,0 +1,4 @@
+time,run_utc,available_utc,temperature_2m,temperature_2m_member01,temperature_2m_member02,temperature_2m_member03,temperature_2m_member04,temperature_2m_member05,temperature_2m_member06,temperature_2m_member07,temperature_2m_member08,temperature_2m_member09,temperature_2m_member10,temperature_2m_member11,temperature_2m_member12,temperature_2m_member13,temperature_2m_member14,temperature_2m_member15,temperature_2m_member16,temperature_2m_member17,temperature_2m_member18,temperature_2m_member19
+2026-12-08,2026-12-08 21:00,2026-12-08 22:55,3.4,3.2,3.0,2.7,2.9,2.6,2.7,2.9,2.9,3.2,3.0,3.2,2.7,3.0,2.9,2.7,3.2,2.5,2.6,2.8
+2026-12-09,2026-12-08 21:00,2026-12-08 22:55,11.4,11.2,10.9,11.5,11.3,11.6,11.2,11.3,11.6,10.8,10.9,10.9,11.5,11.2,11.2,11.3,11.3,12.0,10.8,10.9
+2026-12-10,2026-12-08 21:00,2026-12-08 22:55,12.5,11.6,12.7,12.2,12.0,11.6,11.7,12.4,12.2,12.1,12.2,11.4,12.6,11.9,11.8,11.8,11.3,11.3,12.3,11.1
